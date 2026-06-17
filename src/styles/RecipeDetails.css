@@ -1,0 +1,148 @@
+.recipe-details{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    color: white;
+}
+
+.recipe-header{
+    display: flex;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.recipe-image{
+    width: 500px;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.recipe-content{
+    flex: 1;
+}
+
+.recipe-content h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.recipe-meta p{
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.recipe-instructions{
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.recipe-instructions h2{
+    margin-bottom: 20px;
+    color: #ff9800;
+}
+
+.recipe-instructions p{
+    line-height: 1.8;
+    color: #d4d4d4;
+}
+
+.back-btn-detalhe{
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.back-btn-detalhe:hover{
+    background-color: #e68900;
+}
+
+.ingredients{
+    margin-top: 30px;
+}
+
+.ingredients h2{
+    color: #ff9800;
+    margin-bottom: 15px;
+}
+
+.ingredients ul{
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients li{
+    margin-bottom: 10px;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.recipe-actions{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.favorite-btn{
+    background: transparent;
+    color: #ff9800;
+    border: 2px solid #ff9800;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover{
+    background-color: #ff9800;
+    color: white;
+}
+
+.youtube-btn{
+    text-decoration: none;
+    background-color: #ff0000;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.youtube-btn:hover{
+    background-color: #cc0000;
+}
+
+@media (max-width: 768px) {
+    .recipe-header{
+        flex-direction: column;
+    }
+
+    .recipe-image{
+        width: 100%;
+    }
+
+    .recipe-content h1{
+        font-size: 2rem;
+    }
+
+    .recipe-actions{
+        flex-direction: column;
+    }
+
+    .favorite-btn, .youtube-btn{
+        width: 100%;
+        text-align: center;
+    }
+}
