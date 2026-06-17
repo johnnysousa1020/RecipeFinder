@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import Home from "../pages/Home";
 import Category from "../pages/Category";
 import RecipeDetails from "../pages/RecipeDetails";
@@ -7,7 +7,7 @@ import SearchResults from "../components/SearchResults";
 
 function AppRoutes(){
     return(
-        <BrowserRouter>
+        <HashRouter>
           <Routes>
             <Route path="/" element={<Home />}/>
 
@@ -19,7 +19,7 @@ function AppRoutes(){
 
             <Route path="/search/:term" element={<SearchResults />}/>
           </Routes>
-        </BrowserRouter>
+        </HashRouter>
     )
 }
 
