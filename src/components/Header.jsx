@@ -22,6 +22,16 @@ function Header(){
         setDarkMode(!darkMode)
     }
 
+    const scrollToCategories = () => {
+        const section = document.getElementById("categorias")
+
+        if(section){
+            section.scrollIntoView({
+                behavior: "smooth"
+            })
+        }
+    }
+
     return(
         <header className="header">
             <div className="logo">
@@ -30,8 +40,8 @@ function Header(){
             </div>
 
             <nav className="nav">
-                <a href="/">Inicio</a>
-                <a href="#categorias">Categorias</a>
+                <a>Inicio</a>
+                <a onClick={scrollToCategories}>Categorias</a>
                 <Link to="/favorites">❤️ Favoritos</Link>
                 <button className="theme-btn" onClick={toggleTherme}>{darkMode ? "☀️" : "🌙"}</button>
             </nav>

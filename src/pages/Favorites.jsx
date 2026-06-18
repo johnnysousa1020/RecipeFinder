@@ -30,6 +30,9 @@ function Favorites(){
     if(favorites.length === 0){
         return(
             <div className="favorites-page">
+                <button className="voltar-favorite" onClick={() => navigate(-1)}>
+                    ⇦ Voltar
+                 </button>
                 <h1>Meus Favoritos ❤️</h1>
 
                 <p className="empaty-message">

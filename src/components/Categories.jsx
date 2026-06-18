@@ -12,7 +12,7 @@ function Categories(){
     ]
 
     return(
-        <section className="categories" id="categorias">
+        <section className="categories" id="categorias"> 
             <h2>Categorias Populares</h2>
 
             <div className="categories-grid">
